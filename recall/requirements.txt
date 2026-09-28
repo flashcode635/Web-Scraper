@@ -1,0 +1,5 @@
+google-genai
+pymongo
+pypdf
+python-docx
+python-dotenv
